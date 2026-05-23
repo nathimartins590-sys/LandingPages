@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre mim</title>
 </head>
+
 <body>
     <img src="./osNegocio/basiilleaf.jpg" alt="um gatinho muito proficional" width="150">
     <br>
@@ -27,28 +29,31 @@
     <h1>Passo 1</h1>
     <br>
     <h>Entre no seu perfil do GitHub e abra o repositório do seu projeto.
-    No menu superior do repositório (abaixo do nome do projeto), clique na engrenagem de Settings (Configurações).
-    Na barra lateral esquerda, role um pouco para baixo até a seção Code and automation e clique em Pages.</h>
+        No menu superior do repositório (abaixo do nome do projeto), clique na engrenagem de Settings (Configurações).
+        Na barra lateral esquerda, role um pouco para baixo até a seção Code and automation e clique em Pages.</h>
     <br>
     <h1>Passo 2</h1>
     <br>
     <h>Dentro de GitHub Pages, procure pela seção Build and deployment.
-    Onde está escrito Source, deixe a opção padrão: Deploy from a branch.
-    Logo abaixo, em Branch, mude de None para a branch principal do seu projeto (geralmente se chama main ou master).
-    Ao lado da branch, certifique-se de que a pasta está como /(root) (a menos que seus arquivos de site estejam dentro de uma pasta específica chamada docs).
-    Clique no botão Save (Salvar).</h>
+        Onde está escrito Source, deixe a opção padrão: Deploy from a branch.
+        Logo abaixo, em Branch, mude de None para a branch principal do seu projeto (geralmente se chama main ou
+        master).
+        Ao lado da branch, certifique-se de que a pasta está como /(root) (a menos que seus arquivos de site estejam
+        dentro de uma pasta específica chamada docs).
+        Clique no botão Save (Salvar).</h>
     <br>
     <h1>Passo 3</h1>
     <br>
     <h>Assim que você clicar em salvar, o GitHub vai começar a "construir" o seu site nos bastidores.
-    Aguarde cerca de 1 a 2 minutos e atualize a página de configurações.
-    Um link verde vai aparecer no topo da página do GitHub Pages, dizendo algo como: "Your site is live at...".</h>
+        Aguarde cerca de 1 a 2 minutos e atualize a página de configurações.
+        Um link verde vai aparecer no topo da página do GitHub Pages, dizendo algo como: "Your site is live at...".</h>
     <br>
     <h2>Metodo 2</h2>
     <br>
     <h1>Passo 1</h1>
     <br>
-    <h>Se você está começando o projeto do zero na sua máquina, abra o terminal na pasta dele e rode os comandos básicos do Git:</h>
+    <h>Se você está começando o projeto do zero na sua máquina, abra o terminal na pasta dele e rode os comandos básicos
+        do Git:</h>
     <br>
     <h>git init</h>
     <h>git add .</h>
@@ -58,8 +63,8 @@
     <h1>Passo 2</h1>
     <br>
     <h>Agora você precisa dizer ao Git local para onde ele deve enviar esses arquivos na nuvem.
-    Vá até o GitHub, crie um repositório vazio e copie a URL dele (pode ser o link HTTPS ou SSH).
-    No terminal, vincule o repositório local ao remoto:</h>
+        Vá até o GitHub, crie um repositório vazio e copie a URL dele (pode ser o link HTTPS ou SSH).
+        No terminal, vincule o repositório local ao remoto:</h>
     <br>
     <h>git remote add origin URL_DO_SEU_REPOSITORIO</h>
     <br>
@@ -71,103 +76,124 @@
     <br>
     <h1>Passo 4</h1>
     <br>
-    <h>Fez uma alteração no código e quer que ela vá direto para o site? O processo vira uma rotina de apenas 3 comandos no terminal:</h>
+    <h>Fez uma alteração no código e quer que ela vá direto para o site? O processo vira uma rotina de apenas 3 comandos
+        no terminal:</h>
     <br>
     <h>git add .
-    git commit -m "Ajuste no layout do site"
-    git push</h>
+        git commit -m "Ajuste no layout do site"
+        git push</h>
     <br>
     <h2>Metodo 3</h2>
     <br>
     <h1>Passo 1</h1>
     <br>
     <h>Certifique-se de que o código do seu site
-    (com o arquivo index.html na raiz) já foi enviado para um repositório no seu GitHub
-    (pode usar os mesmos comandos do terminal que vimos antes).</h>
+        (com o arquivo index.html na raiz) já foi enviado para um repositório no seu GitHub
+        (pode usar os mesmos comandos do terminal que vimos antes).</h>
     <br>
     <h1>Passo 2</h1>
     <br>
     <h>Acesse o painel da Cloudflare (crie uma conta gratuita se não tiver).
-    Na barra lateral esquerda, clique em Workers & Pages.
-    Clique no botão Create (Criar) e depois selecione a aba Pages.
-    Clique em Connect to Git (Conectar ao Git).</h>
+        Na barra lateral esquerda, clique em Workers & Pages.
+        Clique no botão Create (Criar) e depois selecione a aba Pages.
+        Clique em Connect to Git (Conectar ao Git).</h>
     <br>
     <h1>Passo 3</h1>
     <br>
     <h>Um botão vai pedir para você conectar sua conta do GitHub. Clique nele.
-    O GitHub vai abrir uma janelinha perguntando quais repositórios a Cloudflare pode ver.
-    💡 Dica: Você pode dar acesso a todos os repositórios ou selecionar apenas o repositório específico do seu site.
-    Após autorizar, você voltará para a tela da Cloudflare. Selecione o repositório do seu projeto na lista e clique em Begin setup (Iniciar configuração).</h>
+        O GitHub vai abrir uma janelinha perguntando quais repositórios a Cloudflare pode ver.
+        💡 Dica: Você pode dar acesso a todos os repositórios ou selecionar apenas o repositório específico do seu site.
+        Após autorizar, você voltará para a tela da Cloudflare. Selecione o repositório do seu projeto na lista e clique
+        em Begin setup (Iniciar configuração).</h>
     <br>
     <h1>Passo 4</h1>
     <br>
     <h>Na próxima tela, você vai definir como a Cloudflare deve ler seu projeto:
-    Project name: Escolha o nome do projeto (ele vai definir o seu link gratuito, ex: nome-do-projeto.pages.dev).
-    Production branch: Escolha a branch principal (geralmente main).
-    Framework preset: Se o seu site for apenas HTML/CSS/JS puro, mude essa opção para None (Nenhum).
-    (Se no futuro você usar React, Vue ou Nuxt, você escolheria o framework aqui).
-    Build command e Build output directory: Se o projeto for simples (HTML puro), pode deixar esses campos totalmente em branco.
-    Clique em Save and Deploy (Salvar e Implantar).</h>
+        Project name: Escolha o nome do projeto (ele vai definir o seu link gratuito, ex: nome-do-projeto.pages.dev).
+        Production branch: Escolha a branch principal (geralmente main).
+        Framework preset: Se o seu site for apenas HTML/CSS/JS puro, mude essa opção para None (Nenhum).
+        (Se no futuro você usar React, Vue ou Nuxt, você escolheria o framework aqui).
+        Build command e Build output directory: Se o projeto for simples (HTML puro), pode deixar esses campos
+        totalmente em branco.
+        Clique em Save and Deploy (Salvar e Implantar).</h>
     <br>
     <h1>Como Atualizar?</h1>
     <br>
     <h>Igualzinho ao processo do Git tradicional! Esqueça o painel da Cloudflare.
-    Sempre que você fizer uma alteração no código pelo seu computador, basta rodar no terminal:</h>
+        Sempre que você fizer uma alteração no código pelo seu computador, basta rodar no terminal:</h>
     <br>
     <h2>Metodo 4</h2>
     <br>
     <h1>Passo 1(e provalmente unico)</h1>
     <br>
     <h>Esse é o jeito visual, ideal para projetos rápidos ou se você não quiser mexer com linhas de comando.
-    Acesse o painel da Cloudflare e vá em Workers & Pages.
-    Clique em Create (Criar) e selecione a aba Pages.
-    Em vez de escolher o Git, clique na opção Upload assets (Fazer upload de arquivos).
-    Dê um nome para o seu projeto (isso vai gerar o seu link .pages.dev).
-    Agora, basta arrastar e soltar a pasta do seu site (onde está o seu index.html) para dentro do quadrado na tela, ou clicar para selecionar a pasta no seu computador.
-    Clique em Deploy site.</h>
+        Acesse o painel da Cloudflare e vá em Workers & Pages.
+        Clique em Create (Criar) e selecione a aba Pages.
+        Em vez de escolher o Git, clique na opção Upload assets (Fazer upload de arquivos).
+        Dê um nome para o seu projeto (isso vai gerar o seu link .pages.dev).
+        Agora, basta arrastar e soltar a pasta do seu site (onde está o seu index.html) para dentro do quadrado na tela,
+        ou clicar para selecionar a pasta no seu computador.
+        Clique em Deploy site.</h>
     <br>
     <h2>Metodo 5</h2>
     <br>
     <h1>Passo 1</h1>
     <br>
-    Para usar o Wrangler, você precisa ter o Node.js instalado no seu computador (pois usaremos o gerenciador de pacotes npm ou npx).
+    Para usar o Wrangler, você precisa ter o Node.js instalado no seu computador (pois usaremos o gerenciador de pacotes
+    npm ou npx).
     <br>
     <h1>Passo 2</h1>
     <br>
-    <h>Antes de enviar qualquer arquivo, o terminal precisa saber quem é você. Na pasta do seu projeto, abra o terminal e rode:
+    <h>Antes de enviar qualquer arquivo, o terminal precisa saber quem é você. Na pasta do seu projeto, abra o terminal
+        e rode:
         Bash: npx wrangler login</h>
     <br>
     <h1>Passo 3</h1>
     <br>
     <h>Agora, para enviar o site, você usa o comando pages deploy. O formato básico dele é:
-        Bash: npx wrangler pages deploy <PASTA_DO_SITE> --project-name=</NOME_DO_PROJETO></NOME_DO_PROJETO></h>
+        Bash: npx wrangler pages deploy <PASTA_DO_SITE> --project-name=</NOME_DO_PROJETO>
+            </NOME_DO_PROJETO>
+    </h>
     <br>
     <h1>Passo 4</h1>
     <br>
-    <h>Se for a primeira vez que você roda esse comando para o projeto, o Wrangler vai te fazer duas perguntas rápidas na própria linha de comando:
-    Would you like to create a new project? (Deseja criar um novo projeto?)
-    Use as setas do teclado para selecionar Yes e dê Enter.
-    Enter the production branch name: (Digite o nome da branch de produção)
-    Pode apenas digitar main (ou master) e dar Enter.</h>
+    <h>Se for a primeira vez que você roda esse comando para o projeto, o Wrangler vai te fazer duas perguntas rápidas
+        na própria linha de comando:
+        Would you like to create a new project? (Deseja criar um novo projeto?)
+        Use as setas do teclado para selecionar Yes e dê Enter.
+        Enter the production branch name: (Digite o nome da branch de produção)
+        Pode apenas digitar main (ou master) e dar Enter.</h>
     <br>
     <h2>Clique na imagem abaixo para ver o repositorio:</h2>
     <br>
     <a href="https://github.com/nathimartins590-sys/LandingPages">
-     <img src="./osNegocio/Dominando-GitHub_ Tu-guía-completa-para-principiantes.jpg" alt="logo do git hub" width="150">
+        <img src="./osNegocio/Dominando-GitHub_ Tu-guía-completa-para-principiantes.jpg" alt="logo do git hub"
+            width="150">
     </a>
+    <br>
+    <h2>Abaixo esta os links dos sites publicados com diferentes methhhhodos:</h2>
+    <a href="https://nathimartins590-sys.github.io/LandingPages/">Link 1</a>
+    
+    
     <br>
     <h2>Abaixo terá os prints do processo de publicação desse site:</h2>
     <br>
-    <img src="./osNegocio/Captura-de-tela-2026-05-22-191909.png" alt="um print de um processo de publicação" width="350">
+    <img src="./osNegocio/Captura-de-tela-2026-05-22-191909.png" alt="um print de um processo de publicação"
+        width="350">
     <br>
-    <img src="./osNegocio/Captura-de-tela-2026-05-22-192717.png" alt="um print de um processo de publicação" width="350">
+    <img src="./osNegocio/Captura-de-tela-2026-05-22-192717.png" alt="um print de um processo de publicação"
+        width="350">
     <br>
-    <img src="./osNegocio/Captura-de-tela-2026-05-22-200206.png" alt="um print de um processo de publicação" width="350">
+    <img src="./osNegocio/Captura-de-tela-2026-05-22-200206.png" alt="um print de um processo de publicação"
+        width="350">
     <br>
-    <img src="./osNegocio/Captura-de-tela-2026-05-22-201045.png" alt="um print de um processo de publicação" width="350">
+    <img src="./osNegocio/Captura-de-tela-2026-05-22-201045.png" alt="um print de um processo de publicação"
+        width="350">
     <br>
-    <img src="./osNegocio/Captura-de-tela-2026-05-22-201558.png" alt="um print de um processo de publicação" width="450">
+    <img src="./osNegocio/Captura-de-tela-2026-05-22-201558.png" alt="um print de um processo de publicação"
+        width="450">
     <br>
 
 </body>
+
 </html>
